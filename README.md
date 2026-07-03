@@ -1,0 +1,1 @@
+Scarlets Minimart — native app auto-update release artifacts only. No source code here.
